@@ -1,6 +1,6 @@
 Visualize and manage your search results in real-time with the new GitHound Explore dashboard. Get started now for free at https://githoundexplore.com/ or by using the `--dashboard` flag. Keep in mind you can still use GitHound without the dashboard.
 
-![Example](https://githoundexplore.com/assets/screenshots/landing-dark.png)
+![Example](https://githoundexplore.com/assets/screenshots/landing.png)
 
 ## Setup
 To get started, run `git-hound --dashboard`. This will walk you through linking git-hound with the dashboard. Then, results will be streamed to the dashboard in real-time.
